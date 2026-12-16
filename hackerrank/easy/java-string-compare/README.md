@@ -44,12 +44,10 @@ The second line contains an integer denoting $k$.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T16:18:55.272Z  
+**Submitted:** 2026-12-16T16:19:00.190Z  
 
 ```java
-import java.util.Scanner;
 
-public class Solution {
    
     public static String getSmallestAndLargest(String s, int k) {
         String smallest = s.substring(0, k);
@@ -59,6 +57,18 @@ public class Solution {
             String sub = s.substring(i, i + k);
 
             if (sub.compareTo(smallest) < 0) {
+                smallest = sub;
+            }
+
+            if (sub.compareTo(largest) > 0) {
+                largest = sub;
+            }
+        }
+
+        return smallest + "\n" + largest;
+    }
+
+
 
 ```
 
