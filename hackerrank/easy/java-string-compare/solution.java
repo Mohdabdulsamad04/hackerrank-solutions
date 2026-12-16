@@ -1,6 +1,4 @@
-import java.util.Scanner;
 
-public class Solution {
    
     public static String getSmallestAndLargest(String s, int k) {
         String smallest = s.substring(0, k);
@@ -10,3 +8,15 @@ public class Solution {
             String sub = s.substring(i, i + k);
 
             if (sub.compareTo(smallest) < 0) {
+                smallest = sub;
+            }
+
+            if (sub.compareTo(largest) > 0) {
+                largest = sub;
+            }
+        }
+
+        return smallest + "\n" + largest;
+    }
+
+
